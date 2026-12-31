@@ -1,0 +1,527 @@
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:3:8: error: unresolved reference: android
+import android.app.Activity
+       ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:4:8: error: unresolved reference: android
+import android.os.Bundle
+       ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:5:8: error: unresolved reference: android
+import android.content.Context
+       ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:6:8: error: unresolved reference: android
+import android.content.Intent
+       ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:7:8: error: unresolved reference: android
+import android.net.wifi.WifiManager
+       ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:8:8: error: unresolved reference: android
+import android.speech.RecognizerIntent
+       ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:9:8: error: unresolved reference: android
+import android.security.keystore.KeyGenParameterSpec
+       ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:10:8: error: unresolved reference: android
+import android.security.keystore.KeyProperties
+       ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:11:8: error: unresolved reference: android
+import android.view.Gravity
+       ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:12:8: error: unresolved reference: android
+import android.widget.*
+       ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:13:12: error: unresolved reference: json
+import org.json.JSONArray
+           ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:14:12: error: unresolved reference: json
+import org.json.JSONObject
+           ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:30:22: error: unresolved reference: Activity
+class MainActivity : Activity() {
+                     ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:31:31: error: unresolved reference: TextView
+    private lateinit var log: TextView
+                              ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:32:33: error: unresolved reference: EditText
+    private lateinit var input: EditText
+                                ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:33:36: error: unresolved reference: EditText
+    private lateinit var keyInput: EditText
+                                   ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:37:41: error: unresolved reference: JSONObject
+    private val results = mutableListOf<JSONObject>()
+                                        ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:38:33: error: unresolved reference: getSharedPreferences
+    private val prefs by lazy { getSharedPreferences("agent", Context.MODE_PRIVATE) }
+                                ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:38:63: error: unresolved reference: Context
+    private val prefs by lazy { getSharedPreferences("agent", Context.MODE_PRIVATE) }
+                                                              ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:41:5: error: 'onCreate' overrides nothing
+    override fun onCreate(savedInstanceState: Bundle?) {
+    ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:41:47: error: unresolved reference: Bundle
+    override fun onCreate(savedInstanceState: Bundle?) {
+                                              ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:42:15: error: unresolved reference: onCreate
+        super.onCreate(savedInstanceState)
+              ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:43:20: error: unresolved reference: LinearLayout
+        val root = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(22,24,22,16) }
+                   ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:43:47: error: unresolved reference: orientation
+        val root = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(22,24,22,16) }
+                                              ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:43:61: error: unresolved reference: LinearLayout
+        val root = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(22,24,22,16) }
+                                                            ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:43:84: error: unresolved reference: setPadding
+        val root = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(22,24,22,16) }
+                                                                                   ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:44:22: error: unresolved reference: TextView
+        root.addView(TextView(this).apply { text = "? Cyber Agent AI"; textSize = 25f; gravity = Gravity.CENTER })
+                     ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:44:45: error: unresolved reference: text
+        root.addView(TextView(this).apply { text = "? Cyber Agent AI"; textSize = 25f; gravity = Gravity.CENTER })
+                                            ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:44:73: error: unresolved reference: textSize
+        root.addView(TextView(this).apply { text = "? Cyber Agent AI"; textSize = 25f; gravity = Gravity.CENTER })
+                                                                        ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:44:89: error: unresolved reference: gravity
+        root.addView(TextView(this).apply { text = "? Cyber Agent AI"; textSize = 25f; gravity = Gravity.CENTER })
+                                                                                        ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:44:99: error: unresolved reference: Gravity
+        root.addView(TextView(this).apply { text = "? Cyber Agent AI"; textSize = 25f; gravity = Gravity.CENTER })
+                                                                                                  ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:45:22: error: unresolved reference: TextView
+        root.addView(TextView(this).apply { text = "??? ????? ?????? ??????? ? ?? ???? ?? ???????"; textSize = 13f; gravity = Gravity.CENTER })
+                     ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:45:45: error: unresolved reference: text
+        root.addView(TextView(this).apply { text = "??? ????? ?????? ??????? ? ?? ???? ?? ???????"; textSize = 13f; gravity = Gravity.CENTER })
+                                            ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:45:101: error: unresolved reference: textSize
+        root.addView(TextView(this).apply { text = "??? ????? ?????? ??????? ? ?? ???? ?? ???????"; textSize = 13f; gravity = Gravity.CENTER })
+                                                                                                    ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:45:117: error: unresolved reference: gravity
+        root.addView(TextView(this).apply { text = "??? ????? ?????? ??????? ? ?? ???? ?? ???????"; textSize = 13f; gravity = Gravity.CENTER })
+                                                                                                                    ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:45:127: error: unresolved reference: Gravity
+        root.addView(TextView(this).apply { text = "??? ????? ?????? ??????? ? ?? ???? ?? ???????"; textSize = 13f; gravity = Gravity.CENTER })
+                                                                                                                              ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:46:20: error: unresolved reference: EditText
+        keyInput = EditText(this).apply { hint = "????? OpenAI API (???????)"; inputType = 129; textSize = 13f }
+                   ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:46:43: error: unresolved reference: hint
+        keyInput = EditText(this).apply { hint = "????? OpenAI API (???????)"; inputType = 129; textSize = 13f }
+                                          ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:46:80: error: unresolved reference: inputType
+        keyInput = EditText(this).apply { hint = "????? OpenAI API (???????)"; inputType = 129; textSize = 13f }
+                                                                               ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:46:97: error: unresolved reference: textSize
+        keyInput = EditText(this).apply { hint = "????? OpenAI API (???????)"; inputType = 129; textSize = 13f }
+                                                                                                ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:48:22: error: unresolved reference: LinearLayout
+        val keyRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+                     ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:48:49: error: unresolved reference: orientation
+        val keyRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+                                                ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:48:63: error: unresolved reference: LinearLayout
+        val keyRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+                                                              ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:49:24: error: unresolved reference: Button
+        keyRow.addView(Button(this).apply { text = "??? ???????"; setOnClickListener { saveKey(); append("?? ??? ??????? ?????? ??? ??? ??????.") } }, LinearLayout.LayoutParams(0,-2,1f))
+                       ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:49:45: error: unresolved reference: text
+        keyRow.addView(Button(this).apply { text = "??? ???????"; setOnClickListener { saveKey(); append("?? ??? ??????? ?????? ??? ??? ??????.") } }, LinearLayout.LayoutParams(0,-2,1f))
+                                            ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:49:67: error: unresolved reference: setOnClickListener
+        keyRow.addView(Button(this).apply { text = "??? ???????"; setOnClickListener { saveKey(); append("?? ??? ??????? ?????? ??? ??? ??????.") } }, LinearLayout.LayoutParams(0,-2,1f))
+                                                                  ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:49:152: error: unresolved reference: LinearLayout
+        keyRow.addView(Button(this).apply { text = "??? ???????"; setOnClickListener { saveKey(); append("?? ??? ??????? ?????? ??? ??? ??????.") } }, LinearLayout.LayoutParams(0,-2,1f))
+                                                                                                                                                       ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:50:24: error: unresolved reference: Button
+        keyRow.addView(Button(this).apply { text = "??? ???????"; setOnClickListener { prefs.edit().remove("key").remove("iv").apply(); keyInput.setText(""); append("?? ??? ??????? ???????.") } }, LinearLayout.LayoutParams(0,-2,1f))
+                       ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:50:45: error: unresolved reference: text
+        keyRow.addView(Button(this).apply { text = "??? ???????"; setOnClickListener { prefs.edit().remove("key").remove("iv").apply(); keyInput.setText(""); append("?? ??? ??????? ???????.") } }, LinearLayout.LayoutParams(0,-2,1f))
+                                            ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:50:67: error: unresolved reference: setOnClickListener
+        keyRow.addView(Button(this).apply { text = "??? ???????"; setOnClickListener { prefs.edit().remove("key").remove("iv").apply(); keyInput.setText(""); append("?? ??? ??????? ???????.") } }, LinearLayout.LayoutParams(0,-2,1f))
+                                                                  ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:50:94: error: unresolved reference: edit
+        keyRow.addView(Button(this).apply { text = "??? ???????"; setOnClickListener { prefs.edit().remove("key").remove("iv").apply(); keyInput.setText(""); append("?? ??? ??????? ???????.") } }, LinearLayout.LayoutParams(0,-2,1f))
+                                                                                             ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:50:198: error: unresolved reference: LinearLayout
+        keyRow.addView(Button(this).apply { text = "??? ???????"; setOnClickListener { prefs.edit().remove("key").remove("iv").apply(); keyInput.setText(""); append("?? ??? ??????? ???????.") } }, LinearLayout.LayoutParams(0,-2,1f))
+                                                                                                                                                                                                     ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:52:26: error: unresolved reference: LinearLayout
+        val commandRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+                         ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:52:53: error: unresolved reference: orientation
+        val commandRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+                                                    ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:52:67: error: unresolved reference: LinearLayout
+        val commandRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+                                                                  ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:53:28: error: unresolved reference: Button
+        commandRow.addView(Button(this).apply { text = "?????"; setOnClickListener { runCommand(input.text.toString()) } }, LinearLayout.LayoutParams(0,-2,1f))
+                           ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:53:49: error: unresolved reference: text
+        commandRow.addView(Button(this).apply { text = "?????"; setOnClickListener { runCommand(input.text.toString()) } }, LinearLayout.LayoutParams(0,-2,1f))
+                                                ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:53:65: error: unresolved reference: setOnClickListener
+        commandRow.addView(Button(this).apply { text = "?????"; setOnClickListener { runCommand(input.text.toString()) } }, LinearLayout.LayoutParams(0,-2,1f))
+                                                                ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:53:125: error: unresolved reference: LinearLayout
+        commandRow.addView(Button(this).apply { text = "?????"; setOnClickListener { runCommand(input.text.toString()) } }, LinearLayout.LayoutParams(0,-2,1f))
+                                                                                                                            ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:54:28: error: unresolved reference: Button
+        commandRow.addView(Button(this).apply { text = "? ???"; setOnClickListener { startVoice() } }, LinearLayout.LayoutParams(0,-2,1f))
+                           ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:54:49: error: unresolved reference: text
+        commandRow.addView(Button(this).apply { text = "? ???"; setOnClickListener { startVoice() } }, LinearLayout.LayoutParams(0,-2,1f))
+                                                ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:54:66: error: unresolved reference: setOnClickListener
+        commandRow.addView(Button(this).apply { text = "? ???"; setOnClickListener { startVoice() } }, LinearLayout.LayoutParams(0,-2,1f))
+                                                                 ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:54:105: error: unresolved reference: LinearLayout
+        commandRow.addView(Button(this).apply { text = "? ???"; setOnClickListener { startVoice() } }, LinearLayout.LayoutParams(0,-2,1f))
+                                                                                                        ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:56:25: error: unresolved reference: LinearLayout
+        val actionRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+                        ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:56:52: error: unresolved reference: orientation
+        val actionRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+                                                   ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:56:66: error: unresolved reference: LinearLayout
+        val actionRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+                                                                 ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:57:27: error: unresolved reference: Button
+        actionRow.addView(Button(this).apply { text = "?????? + ?????"; setOnClickListener { scanNetwork() } }, LinearLayout.LayoutParams(0,-2,1f))
+                          ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:57:48: error: unresolved reference: text
+        actionRow.addView(Button(this).apply { text = "?????? + ?????"; setOnClickListener { scanNetwork() } }, LinearLayout.LayoutParams(0,-2,1f))
+                                               ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:57:73: error: unresolved reference: setOnClickListener
+        actionRow.addView(Button(this).apply { text = "?????? + ?????"; setOnClickListener { scanNetwork() } }, LinearLayout.LayoutParams(0,-2,1f))
+                                                                        ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:57:113: error: unresolved reference: LinearLayout
+        actionRow.addView(Button(this).apply { text = "?????? + ?????"; setOnClickListener { scanNetwork() } }, LinearLayout.LayoutParams(0,-2,1f))
+                                                                                                                ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:58:27: error: unresolved reference: Button
+        actionRow.addView(Button(this).apply { text = "??? ???????"; setOnClickListener { scanNetwork(true) } }, LinearLayout.LayoutParams(0,-2,1f))
+                          ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:58:48: error: unresolved reference: text
+        actionRow.addView(Button(this).apply { text = "??? ???????"; setOnClickListener { scanNetwork(true) } }, LinearLayout.LayoutParams(0,-2,1f))
+                                               ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:58:70: error: unresolved reference: setOnClickListener
+        actionRow.addView(Button(this).apply { text = "??? ???????"; setOnClickListener { scanNetwork(true) } }, LinearLayout.LayoutParams(0,-2,1f))
+                                                                     ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:58:114: error: unresolved reference: LinearLayout
+        actionRow.addView(Button(this).apply { text = "??? ???????"; setOnClickListener { scanNetwork(true) } }, LinearLayout.LayoutParams(0,-2,1f))
+                                                                                                                 ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:60:25: error: unresolved reference: LinearLayout
+        val reportRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+                        ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:60:52: error: unresolved reference: orientation
+        val reportRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+                                                   ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:60:66: error: unresolved reference: LinearLayout
+        val reportRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+                                                                 ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:61:27: error: unresolved reference: Button
+        reportRow.addView(Button(this).apply { text = "??? ???????"; setOnClickListener { saveReport() } }, LinearLayout.LayoutParams(0,-2,1f))
+                          ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:61:48: error: unresolved reference: text
+        reportRow.addView(Button(this).apply { text = "??? ???????"; setOnClickListener { saveReport() } }, LinearLayout.LayoutParams(0,-2,1f))
+                                               ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:61:70: error: unresolved reference: setOnClickListener
+        reportRow.addView(Button(this).apply { text = "??? ???????"; setOnClickListener { saveReport() } }, LinearLayout.LayoutParams(0,-2,1f))
+                                                                     ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:61:109: error: unresolved reference: LinearLayout
+        reportRow.addView(Button(this).apply { text = "??? ???????"; setOnClickListener { saveReport() } }, LinearLayout.LayoutParams(0,-2,1f))
+                                                                                                            ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:62:27: error: unresolved reference: Button
+        reportRow.addView(Button(this).apply { text = "???????? ????????"; setOnClickListener { listReports() } }, LinearLayout.LayoutParams(0,-2,1f))
+                          ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:62:48: error: unresolved reference: text
+        reportRow.addView(Button(this).apply { text = "???????? ????????"; setOnClickListener { listReports() } }, LinearLayout.LayoutParams(0,-2,1f))
+                                               ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:62:76: error: unresolved reference: setOnClickListener
+        reportRow.addView(Button(this).apply { text = "???????? ????????"; setOnClickListener { listReports() } }, LinearLayout.LayoutParams(0,-2,1f))
+                                                                           ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:62:116: error: unresolved reference: LinearLayout
+        reportRow.addView(Button(this).apply { text = "???????? ????????"; setOnClickListener { listReports() } }, LinearLayout.LayoutParams(0,-2,1f))
+                                                                                                                   ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:64:17: error: unresolved reference: EditText
+        input = EditText(this).apply { hint = "???? ???? ????????..."; textSize = 16f }
+                ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:64:40: error: unresolved reference: hint
+        input = EditText(this).apply { hint = "???? ???? ????????..."; textSize = 16f }
+                                       ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:64:72: error: unresolved reference: textSize
+        input = EditText(this).apply { hint = "???? ???? ????????..."; textSize = 16f }
+                                                                       ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:66:22: error: unresolved reference: ScrollView
+        val scroll = ScrollView(this)
+                     ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:67:15: error: unresolved reference: TextView
+        log = TextView(this).apply { textSize = 14f; text = "????. ?????: ????? ???????? ??? ?????????? ???? ???????? ???? ???????."; setPadding(4,12,4,12) }
+              ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:67:38: error: unresolved reference: textSize
+        log = TextView(this).apply { textSize = 14f; text = "????. ?????: ????? ???????? ??? ?????????? ???? ???????? ???? ???????."; setPadding(4,12,4,12) }
+                                     ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:67:54: error: unresolved reference: text
+        log = TextView(this).apply { textSize = 14f; text = "????. ?????: ????? ???????? ??? ?????????? ???? ???????? ???? ???????."; setPadding(4,12,4,12) }
+                                                     ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:67:135: error: unresolved reference: setPadding
+        log = TextView(this).apply { textSize = 14f; text = "????. ?????: ????? ???????? ??? ?????????? ???? ???????? ???? ???????."; setPadding(4,12,4,12) }
+                                                                                                                                      ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:68:51: error: unresolved reference: LinearLayout
+        scroll.addView(log); root.addView(scroll, LinearLayout.LayoutParams(-1,0,1f))
+                                                  ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:69:9: error: unresolved reference: setContentView
+        setContentView(root)
+        ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:70:36: error: unresolved reference. None of the following candidates is applicable because of receiver type mismatch: 
+public inline operator fun <T : Any, R : ClosedRange<TypeVariable(T)>> TypeVariable(R).contains(element: TypeVariable(T)?): Boolean where R : Iterable<TypeVariable(T)> defined in kotlin.ranges
+public inline operator fun <T : Any, R : OpenEndRange<TypeVariable(T)>> TypeVariable(R).contains(element: TypeVariable(T)?): Boolean where R : Iterable<TypeVariable(T)> defined in kotlin.ranges
+public operator fun <T> Array<out TypeVariable(T)>.contains(element: TypeVariable(T)): Boolean defined in kotlin.collections
+public operator fun BooleanArray.contains(element: Boolean): Boolean defined in kotlin.collections
+public operator fun ByteArray.contains(element: Byte): Boolean defined in kotlin.collections
+public operator fun CharArray.contains(element: Char): Boolean defined in kotlin.collections
+public operator fun CharSequence.contains(char: Char, ignoreCase: Boolean = ...): Boolean defined in kotlin.text
+public operator fun CharSequence.contains(other: CharSequence, ignoreCase: Boolean = ...): Boolean defined in kotlin.text
+public inline operator fun CharSequence.contains(regex: Regex): Boolean defined in kotlin.text
+public operator fun IntArray.contains(element: Int): Boolean defined in kotlin.collections
+public operator fun LongArray.contains(element: Long): Boolean defined in kotlin.collections
+public operator fun ShortArray.contains(element: Short): Boolean defined in kotlin.collections
+public operator fun <T> Iterable<TypeVariable(T)>.contains(element: TypeVariable(T)): Boolean defined in kotlin.collections
+public inline operator fun <K, V> Map<out TypeVariable(K), TypeVariable(V)>.contains(key: TypeVariable(K)): Boolean defined in kotlin.collections
+public inline operator fun CharRange.contains(element: Char?): Boolean defined in kotlin.ranges
+public operator fun ClosedRange<Byte>.contains(value: Int): Boolean defined in kotlin.ranges
+public operator fun ClosedRange<Byte>.contains(value: Long): Boolean defined in kotlin.ranges
+public operator fun ClosedRange<Byte>.contains(value: Short): Boolean defined in kotlin.ranges
+public operator fun ClosedRange<Double>.contains(value: Float): Boolean defined in kotlin.ranges
+public operator fun ClosedRange<Float>.contains(value: Double): Boolean defined in kotlin.ranges
+public operator fun ClosedRange<Int>.contains(value: Byte): Boolean defined in kotlin.ranges
+public operator fun ClosedRange<Int>.contains(value: Long): Boolean defined in kotlin.ranges
+public operator fun ClosedRange<Int>.contains(value: Short): Boolean defined in kotlin.ranges
+public operator fun ClosedRange<Long>.contains(value: Byte): Boolean defined in kotlin.ranges
+public operator fun ClosedRange<Long>.contains(value: Int): Boolean defined in kotlin.ranges
+public operator fun ClosedRange<Long>.contains(value: Short): Boolean defined in kotlin.ranges
+public operator fun ClosedRange<Short>.contains(value: Byte): Boolean defined in kotlin.ranges
+public operator fun ClosedRange<Short>.contains(value: Int): Boolean defined in kotlin.ranges
+public operator fun ClosedRange<Short>.contains(value: Long): Boolean defined in kotlin.ranges
+public inline operator fun IntRange.contains(value: Byte): Boolean defined in kotlin.ranges
+public inline operator fun IntRange.contains(element: Int?): Boolean defined in kotlin.ranges
+public inline operator fun IntRange.contains(value: Long): Boolean defined in kotlin.ranges
+public inline operator fun IntRange.contains(value: Short): Boolean defined in kotlin.ranges
+public inline operator fun LongRange.contains(value: Byte): Boolean defined in kotlin.ranges
+public inline operator fun LongRange.contains(value: Int): Boolean defined in kotlin.ranges
+public inline operator fun LongRange.contains(element: Long?): Boolean defined in kotlin.ranges
+public inline operator fun LongRange.contains(value: Short): Boolean defined in kotlin.ranges
+public operator fun OpenEndRange<Byte>.contains(value: Int): Boolean defined in kotlin.ranges
+public operator fun OpenEndRange<Byte>.contains(value: Long): Boolean defined in kotlin.ranges
+public operator fun OpenEndRange<Byte>.contains(value: Short): Boolean defined in kotlin.ranges
+public operator fun OpenEndRange<Double>.contains(value: Float): Boolean defined in kotlin.ranges
+public operator fun OpenEndRange<Int>.contains(value: Byte): Boolean defined in kotlin.ranges
+public operator fun OpenEndRange<Int>.contains(value: Long): Boolean defined in kotlin.ranges
+public operator fun OpenEndRange<Int>.contains(value: Short): Boolean defined in kotlin.ranges
+public operator fun OpenEndRange<Long>.contains(value: Byte): Boolean defined in kotlin.ranges
+public operator fun OpenEndRange<Long>.contains(value: Int): Boolean defined in kotlin.ranges
+public operator fun OpenEndRange<Long>.contains(value: Short): Boolean defined in kotlin.ranges
+public operator fun OpenEndRange<Short>.contains(value: Byte): Boolean defined in kotlin.ranges
+public operator fun OpenEndRange<Short>.contains(value: Int): Boolean defined in kotlin.ranges
+public operator fun OpenEndRange<Short>.contains(value: Long): Boolean defined in kotlin.ranges
+public operator fun UIntRange.contains(value: UByte): Boolean defined in kotlin.ranges
+public inline operator fun UIntRange.contains(element: UInt?): Boolean defined in kotlin.ranges
+public operator fun UIntRange.contains(value: ULong): Boolean defined in kotlin.ranges
+public operator fun UIntRange.contains(value: UShort): Boolean defined in kotlin.ranges
+public operator fun ULongRange.contains(value: UByte): Boolean defined in kotlin.ranges
+public operator fun ULongRange.contains(value: UInt): Boolean defined in kotlin.ranges
+public inline operator fun ULongRange.contains(element: ULong?): Boolean defined in kotlin.ranges
+public operator fun ULongRange.contains(value: UShort): Boolean defined in kotlin.ranges
+public operator fun <T> Sequence<TypeVariable(T)>.contains(element: TypeVariable(T)): Boolean defined in kotlin.sequences
+        keyInput.setText(if (prefs.contains("key")) "????????????????" else "")
+                                   ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:73:37: error: unresolved reference: runOnUiThread
+    private fun append(s: String) { runOnUiThread { log.append("\n\n$s") } }
+                                    ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:78:44: error: unresolved reference: KeyProperties
+        val gen = KeyGenerator.getInstance(KeyProperties.KEY_ALGORITHM_AES, "AndroidKeyStore")
+                                           ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:79:18: error: unresolved reference: KeyGenParameterSpec
+        gen.init(KeyGenParameterSpec.Builder(alias, KeyProperties.PURPOSE_ENCRYPT or KeyProperties.PURPOSE_DECRYPT)
+                 ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:79:53: error: unresolved reference: KeyProperties
+        gen.init(KeyGenParameterSpec.Builder(alias, KeyProperties.PURPOSE_ENCRYPT or KeyProperties.PURPOSE_DECRYPT)
+                                                    ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:79:86: error: unresolved reference: KeyProperties
+        gen.init(KeyGenParameterSpec.Builder(alias, KeyProperties.PURPOSE_ENCRYPT or KeyProperties.PURPOSE_DECRYPT)
+                                                                                     ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:80:28: error: unresolved reference: KeyProperties
+            .setBlockModes(KeyProperties.BLOCK_MODE_GCM).setEncryptionPaddings(KeyProperties.ENCRYPTION_PADDING_NONE).build())
+                           ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:80:80: error: unresolved reference: KeyProperties
+            .setBlockModes(KeyProperties.BLOCK_MODE_GCM).setEncryptionPaddings(KeyProperties.ENCRYPTION_PADDING_NONE).build())
+                                                                               ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:88:15: error: unresolved reference: edit
+        prefs.edit().putString("key", android.util.Base64.encodeToString(encrypted, android.util.Base64.NO_WRAP))
+              ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:88:39: error: unresolved reference: android
+        prefs.edit().putString("key", android.util.Base64.encodeToString(encrypted, android.util.Base64.NO_WRAP))
+                                      ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:88:85: error: unresolved reference: android
+        prefs.edit().putString("key", android.util.Base64.encodeToString(encrypted, android.util.Base64.NO_WRAP))
+                                                                                    ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:89:30: error: unresolved reference: android
+            .putString("iv", android.util.Base64.encodeToString(cipher.iv, android.util.Base64.NO_WRAP)).apply()
+                             ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:89:76: error: unresolved reference: android
+            .putString("iv", android.util.Base64.encodeToString(cipher.iv, android.util.Base64.NO_WRAP)).apply()
+                                                                           ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:94:30: error: unresolved reference: getString
+            val data = prefs.getString("key", null) ?: return null
+                             ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:95:32: error: unresolved reference: getString
+            val ivText = prefs.getString("iv", null) ?: return null
+                               ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:96:22: error: unresolved reference: android
+            val iv = android.util.Base64.decode(ivText, android.util.Base64.NO_WRAP)
+                     ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:96:57: error: unresolved reference: android
+            val iv = android.util.Base64.decode(ivText, android.util.Base64.NO_WRAP)
+                                                        ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:97:23: error: unresolved reference: android
+            val enc = android.util.Base64.decode(data, android.util.Base64.NO_WRAP)
+                      ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:97:56: error: unresolved reference: android
+            val enc = android.util.Base64.decode(data, android.util.Base64.NO_WRAP)
+                                                       ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:106:15: error: unresolved reference: startActivityForResult
+        try { startActivityForResult(Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH).apply {
+              ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:106:38: error: unresolved reference: Intent
+        try { startActivityForResult(Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH).apply {
+                                     ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:106:45: error: unresolved reference: RecognizerIntent
+        try { startActivityForResult(Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH).apply {
+                                            ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:107:13: error: unresolved reference: putExtra
+            putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
+            ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:107:22: error: unresolved reference: RecognizerIntent
+            putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
+                     ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:107:61: error: unresolved reference: RecognizerIntent
+            putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
+                                                            ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:108:13: error: unresolved reference: putExtra
+            putExtra(RecognizerIntent.EXTRA_LANGUAGE, "ar"); putExtra(RecognizerIntent.EXTRA_PROMPT, "??? ???? ??????")
+            ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:108:22: error: unresolved reference: RecognizerIntent
+            putExtra(RecognizerIntent.EXTRA_LANGUAGE, "ar"); putExtra(RecognizerIntent.EXTRA_PROMPT, "??? ???? ??????")
+                     ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:108:62: error: unresolved reference: putExtra
+            putExtra(RecognizerIntent.EXTRA_LANGUAGE, "ar"); putExtra(RecognizerIntent.EXTRA_PROMPT, "??? ???? ??????")
+                                                             ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:108:71: error: unresolved reference: RecognizerIntent
+            putExtra(RecognizerIntent.EXTRA_LANGUAGE, "ar"); putExtra(RecognizerIntent.EXTRA_PROMPT, "??? ???? ??????")
+                                                                      ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:111:34: error: 'onActivityResult' overrides nothing
+    @Deprecated("Compatibility") override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
+                                 ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:111:105: error: unresolved reference: Intent
+    @Deprecated("Compatibility") override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
+                                                                                                        ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:112:15: error: unresolved reference: onActivityResult
+        super.onActivityResult(requestCode, resultCode, data)
+              ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:113:56: error: unresolved reference: RESULT_OK
+        if (requestCode == speechCode && resultCode == RESULT_OK) {
+                                                       ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:114:51: error: unresolved reference: RecognizerIntent
+            val s = data?.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS)?.firstOrNull().orEmpty(); input.setText(s); runCommand(s)
+                                                  ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:128:22: error: unresolved reference: getSystemService
+            val wm = getSystemService(Context.WIFI_SERVICE) as WifiManager
+                     ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:128:39: error: unresolved reference: Context
+            val wm = getSystemService(Context.WIFI_SERVICE) as WifiManager
+                                      ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:128:64: error: unresolved reference: WifiManager
+            val wm = getSystemService(Context.WIFI_SERVICE) as WifiManager
+                                                               ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:149:55: error: unresolved reference: JSONObject
+                        java.util.concurrent.Callable<JSONObject?> {
+                                                      ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:163:33: error: unresolved reference: JSONObject
+                                JSONObject().put("ip", ip)
+                                ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:164:51: error: unresolved reference: JSONArray
+                                    .put("ports", JSONArray(open.sorted()))
+                                                  ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:174:37: error: unresolved reference: getString
+                    }.sortedBy { it.getString("ip").substringAfterLast(".").toIntOrNull() ?: 0 }
+                                    ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:181:52: error: unresolved reference: getJSONArray
+                            val openPorts = device.getJSONArray("ports")
+                                                   ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:183:39: error: unresolved reference: getString
+                            "${device.getString("ip")} ? ${device.getString("type")} ? TCP: $portText ? ${device.getString("risk")}"
+                                      ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:183:67: error: unresolved reference: getString
+                            "${device.getString("ip")} ? ${device.getString("type")} ? TCP: $portText ? ${device.getString("risk")}"
+                                                                  ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:183:114: error: unresolved reference: getString
+                            "${device.getString("ip")} ? ${device.getString("type")} ? TCP: $portText ? ${device.getString("risk")}"
+                                                                                                                 ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:211:62: error: unresolved reference: JSONObject
+        val snapshot = synchronized(results) { results.map { JSONObject(it.toString()) } }
+                                                             ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:211:73: error: unresolved reference: it
+        val snapshot = synchronized(results) { results.map { JSONObject(it.toString()) } }
+                                                                        ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:215:26: error: unresolved reference: JSONObject
+            val report = JSONObject().put("created", Date().toString()).put("scope", "local Wi-Fi IPv4 /24")
+                         ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:216:33: error: unresolved reference: JSONArray
+                .put("devices", JSONArray(snapshot)).put("note", "??????? ????? ??? ???? ????? ????? ????")
+                                ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:217:13: error: unresolved reference: openFileOutput
+            openFileOutput("security_report_$stamp.json", Context.MODE_PRIVATE).use { it.write(report.toString(2).toByteArray()) }
+            ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:217:59: error: unresolved reference: Context
+            openFileOutput("security_report_$stamp.json", Context.MODE_PRIVATE).use { it.write(report.toString(2).toByteArray()) }
+                                                          ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:217:87: error: unresolved reference: it
+            openFileOutput("security_report_$stamp.json", Context.MODE_PRIVATE).use { it.write(report.toString(2).toByteArray()) }
+                                                                                      ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:222:21: error: unresolved reference: fileList
+        val files = fileList().filter { it.startsWith("security_report_") }.sortedDescending()
+                    ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:222:41: error: unresolved reference: it
+        val files = fileList().filter { it.startsWith("security_report_") }.sortedDescending()
+                                        ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:234:28: error: unresolved reference: JSONObject
+                val body = JSONObject().put("model","gpt-4o-mini").put("messages",JSONArray()
+                           ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:234:83: error: unresolved reference: JSONArray
+                val body = JSONObject().put("model","gpt-4o-mini").put("messages",JSONArray()
+                                                                                  ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:235:26: error: unresolved reference: JSONObject
+                    .put(JSONObject().put("role","system").put("content",sys)).put(JSONObject().put("role","user").put("content",prompt)))
+                         ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:235:84: error: unresolved reference: JSONObject
+                    .put(JSONObject().put("role","system").put("content",sys)).put(JSONObject().put("role","user").put("content",prompt)))
+                                                                                   ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:239:63: error: unresolved reference: JSONObject
+                if(code in 200..299) append("????? ??????:\n"+JSONObject(response).getJSONArray("choices").getJSONObject(0).getJSONObject("message").getString("content"))
+                                                              ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:245:5: error: 'onDestroy' overrides nothing
+    override fun onDestroy() { worker.shutdownNow(); super.onDestroy() }
+    ^
+mnt/data/cyberagent/app/src/main/java/com/example/cyberagent/MainActivity.kt:245:60: error: unresolved reference: onDestroy
+    override fun onDestroy() { worker.shutdownNow(); super.onDestroy() }
+                                                           ^
